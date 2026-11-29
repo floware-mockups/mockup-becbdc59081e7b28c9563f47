@@ -1,0 +1,189 @@
+{
+  "title": "Registro presenze del laboratorio",
+  "description": "Consulta e aggiorna le presenze, gli orari e le attività del laboratorio didattico.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "presenze",
+      "title": "Presenze",
+      "description": "Registro giornaliero delle entrate, delle uscite e delle attività svolte.",
+      "metrics": [
+        {
+          "label": "Presenze registrate",
+          "value": "8"
+        },
+        {
+          "label": "In laboratorio",
+          "value": "3"
+        },
+        {
+          "label": "Uscite completate",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Lumo",
+          "09:00",
+          "11:00",
+          "Esperimenti con carta"
+        ],
+        [
+          "12/05/2026",
+          "Vela",
+          "09:05",
+          "11:05",
+          "Modelli geometrici"
+        ],
+        [
+          "12/05/2026",
+          "Nubi",
+          "09:10",
+          "—",
+          "Colori naturali"
+        ],
+        [
+          "12/05/2026",
+          "Piuma",
+          "09:15",
+          "—",
+          "Costruzioni modulari"
+        ],
+        [
+          "12/05/2026",
+          "Bramo",
+          "09:20",
+          "—",
+          "Osservazione delle ombre"
+        ],
+        [
+          "11/05/2026",
+          "Rill",
+          "09:00",
+          "11:00",
+          "Piccoli circuiti"
+        ],
+        [
+          "11/05/2026",
+          "Timo",
+          "09:10",
+          "11:10",
+          "Forme e texture"
+        ],
+        [
+          "11/05/2026",
+          "Fosca",
+          "09:15",
+          "11:15",
+          "Racconti illustrati"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività"
+      ]
+    },
+    {
+      "id": "attivita",
+      "title": "Attività svolte",
+      "description": "Consulta le attività annotate durante gli incontri del laboratorio.",
+      "metrics": [
+        {
+          "label": "Attività registrate",
+          "value": "8"
+        },
+        {
+          "label": "Giornate coinvolte",
+          "value": "4"
+        },
+        {
+          "label": "Tipologie di attività",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Attività",
+        "Partecipante",
+        "Durata",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Esperimenti con carta",
+          "Lumo",
+          "2 ore",
+          "Completata"
+        ],
+        [
+          "12/05/2026",
+          "Modelli geometrici",
+          "Vela",
+          "2 ore",
+          "Completata"
+        ],
+        [
+          "12/05/2026",
+          "Colori naturali",
+          "Nubi",
+          "In corso",
+          "In corso"
+        ],
+        [
+          "12/05/2026",
+          "Costruzioni modulari",
+          "Piuma",
+          "In corso",
+          "In corso"
+        ],
+        [
+          "11/05/2026",
+          "Piccoli circuiti",
+          "Rill",
+          "2 ore",
+          "Completata"
+        ],
+        [
+          "11/05/2026",
+          "Forme e texture",
+          "Timo",
+          "2 ore",
+          "Completata"
+        ],
+        [
+          "10/05/2026",
+          "Racconti illustrati",
+          "Fosca",
+          "2 ore",
+          "Completata"
+        ],
+        [
+          "09/05/2026",
+          "Osservazione delle ombre",
+          "Bramo",
+          "1 ora",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Attività",
+        "Partecipante",
+        "Durata",
+        "Esito"
+      ]
+    }
+  ]
+}
